@@ -36,8 +36,8 @@ def main():
     print("\n Hello Python Multiverse!\n\n")
 
     #Let's try to print something with some variables..  
-    year=2024
-    semester="Spring"
+    year=2026
+    semester="Summer"
     
     #I can just add up strings into a single MONSTER string!
     mystr="This is " + " " + semester + " " + "semester" + " " + "of" + " " + str(year) + "!\n"
